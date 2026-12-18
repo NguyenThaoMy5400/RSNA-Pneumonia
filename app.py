@@ -76,7 +76,7 @@ st.caption("ResNet18 (nhị phân: Normal / Pneumonia) kèm bản đồ giải t
            "Heatmap luôn giải thích cho lớp **Pneumonia** bất kể dự đoán.")
 
 uploaded = st.file_uploader(
-    "Tải lên ảnh X-quang ngực (PNG, JPG hoặc DICOM .dcm)",
+    "Tải lên ảnh X-quang (PNG, JPG hoặc DICOM .dcm)",
     type=["png", "jpg", "jpeg", "dcm", "dicom"],
 )
 
